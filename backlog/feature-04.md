@@ -1,7 +1,7 @@
 # Feature 04 — Brewing guides
 
-**Owner:** _TBD (member 4)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Emira
+**Priority:** Must
 
 ## Problem
 
@@ -9,7 +9,8 @@ New subscribers receive specialty beans but don't know how to brew them well, an
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+1. Give print out card containing easy steps on how to brew
+2. In the card, 
 
 ## How we'll know it worked
 
