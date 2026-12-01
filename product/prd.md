@@ -46,9 +46,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 5 — Coffee enthusiast
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: Aldi
+- I want to: Sleep
+- So that: I'm fit
 
 ## 4. Out of scope for v1.0
 
