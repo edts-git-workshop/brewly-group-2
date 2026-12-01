@@ -50,6 +50,12 @@ In Act 3, fill in only your own story — leave the others alone.
 - I want to: _TBD_
 - So that: _TBD_
 
+### Story 6 — Coffee Lover
+
+- As a: coffe lover 
+- I want to: i want to change all coffe shop as kopdes (kopi desa)
+- So that: i can easly to drink coffe wherever i go 
+
 ## 4. Out of scope for v1.0
 
 - Physical cafés or pickup points
