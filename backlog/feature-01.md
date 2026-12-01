@@ -1,7 +1,7 @@
 # Feature 01 — Pause a delivery
 
-**Owner:** _TBD (member 1)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Juma (member 1)_
+**Priority:** Must_
 
 ## Problem
 
@@ -9,8 +9,7 @@ Subscribers going on holiday cancel instead of skipping a month, and many never 
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
-
+Introduce a Subscription Pause Feature
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+pause adoption rate
