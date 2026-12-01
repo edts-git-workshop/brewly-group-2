@@ -1,7 +1,7 @@
 # Feature 03 — Roaster profiles
 
-**Owner:** _TBD (member 3)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Deus
+**Priority:** Must
 
 ## Problem
 
@@ -9,8 +9,8 @@ Subscribers don't know who roasted their beans, so they feel no connection to th
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
-
+Create a ranked list of roasters, which consist of profile pictures, experiences, siganture brew, and user's review so that customer can connect with roasters.
+Add entry point to order in app to the related roaster
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+1. Order conversion from roaster profile
