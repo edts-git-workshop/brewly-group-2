@@ -1,7 +1,7 @@
 # Feature 02 — Gift subscriptions
 
-**Owner:** _TBD (member 2)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** _Ryco (member 2)_
+**Priority:** nice to have
 
 ## Problem
 
@@ -9,8 +9,8 @@ People want to give Brewly as a present, but today a subscription can only be bo
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+the apps should enable users to buy coffee for someone 
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+_number of user buy gift per day._
