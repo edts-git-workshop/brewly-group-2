@@ -34,9 +34,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 3 — Gift buyer
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: Customer
+- I want to: gift a buyer
+- So that: i can make it happen
 
 ### Story 4 — Local roaster (supplier side)
 
